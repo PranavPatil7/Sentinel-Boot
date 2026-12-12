@@ -1,4 +1,4 @@
-# TrustCore-TPM
+# Sentinel Boot – Enterprise Platform Security and Attestation Framework                                
 
 **TPM-Based Device Fingerprinting Library**
 
@@ -736,36 +736,3 @@ Tested on Intel Core i7-8650U with TPM 2.0:
 - Platform-specific (cannot migrate between devices)
 - PCR changes require re-enrollment
 - Software TPM emulators provide reduced security
-
-## Contributing
-
-Contributions welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## License
-
-MIT License - see [LICENSE](LICENSE) file.
-
-## References
-
-- [TCG TPM 2.0 Specification](https://trustedcomputinggroup.org/resource/tpm-library-specification/)
-- [NIST SP 800-57: Key Management](https://csrc.nist.gov/publications/detail/sp/800-57-part-1/rev-5/final)
-- [FIPS 140-2: Security Requirements](https://csrc.nist.gov/publications/detail/fips/140/2/final)
-
-## Support
-
-- GitHub Issues: https://github.com/Johnsonajibi/Trustcore-TPM/issues
-- Documentation: https://github.com/Johnsonajibi/Trustcore-TPM
-
-## Changelog
-
-### Version 1.0.1 (2024-01-15)
-- Fixed package name to trustcore-tpm
-- Updated documentation
-- Production release
-
-### Version 1.0.0 (2024-01-15)
-- Initial release
-- TPM 2.0 support
-- Complete fingerprinting system
-- Policy enforcement
-- Audit logging
